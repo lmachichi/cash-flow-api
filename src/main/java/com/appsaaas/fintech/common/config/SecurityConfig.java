@@ -98,8 +98,8 @@ public class SecurityConfig {
                 "https://localhost:5500",
                 "https://192.168.15.5:5500",
                 "http://192.168.15.5:5500",
-                "http://souhaile.runasp.net",
-                "https://souhaile.runasp.net"
+                "http://ligado.flyasp.net/",
+                "https://ligado.flyasp.net"
         ));
 
         // Méthodes HTTP autorisées
